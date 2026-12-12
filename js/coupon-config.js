@@ -13,6 +13,26 @@ const COUPON_CONFIG = {
   },
 
   coupons: {
+
+      "GET10": {
+      creatorName: "GET10",
+      active: true,
+      startDate: "2026-12-09",
+      endDate: "2027-12-31",
+      products: ["vomitbag"],
+      discountLabel: "Special 10% OFF Christmas Discount",
+      prices: {
+        vomitbag: { 0: 396, 1: 756, 2: 1440 }
+      },
+      buttons: {
+        vomitbag: {
+          0: "pl_UBDRsVsBDHOMrJ",
+          1: "pl_UBDSq2TCiADuWT",
+          2: "pl_UBDTtDogV5I7E1"
+        }
+      }
+    },
+    
      "SIMRAN": {
       creatorName: "SIMRAN",
       active: true,

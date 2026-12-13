@@ -15,6 +15,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+<link rel="stylesheet" href="./christmasoffer/style.css">
+
 <style>
 :root {
   --primary: #14532d;
@@ -1069,6 +1071,23 @@ fbq('track', 'PageView');
 </head>
 <body>
 
+  <!-- CHRISTMAS 10% OFF POPUP -->
+<div class="promo-overlay" id="christmasPromoOverlay" role="dialog" aria-modal="true" aria-label="Christmas Savings 10% Off Offer">
+  <div class="promo-modal">
+    <button type="button" class="promo-close-btn" id="closeChristmasPromo" aria-label="Close Offer Popup">✕</button>
+    
+    <!-- Clicking the banner also claims the code -->
+    <button type="button" class="promo-banner-link" onclick="claimChristmasOffer()">
+      <img src="./christmasoffer/christmas-offer.jpeg" alt="Christmas Savings Special Holiday Offer - 10% Off on all Vomit Bags. Use Code GET10" />
+    </button>
+
+    <div class="promo-footer-bar">
+      <div class="promo-code-pill">Code: <strong>GET10</strong></div>
+      <button type="button" class="promo-claim-btn" onclick="claimChristmasOffer()">Apply 10% OFF Now →</button>
+    </div>
+  </div>
+</div>
+
 <div class="top-bar">
 🇮🇳 Support Clean India • Free Pan-India Shipping • Best Quality Vomit Bags
 </div>
@@ -1840,5 +1859,7 @@ selectPack(0);
 </script>
 <script src="../js/coupon-config.js"></script>
 <script src="../js/coupon-engine.js"></script>
+
+<script src="./christmasoffer/script.js"></script>
 </body>
 </html>
